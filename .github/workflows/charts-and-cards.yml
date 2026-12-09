@@ -13,7 +13,6 @@ jobs:
         with: {python-version: '3.12'}
       - run: python scripts/radar.py --data assets/skills.json -o assets/radar
       - run: python scripts/radar.py --github utkraa9 -o assets/radar-langs --limit 7
-      - run: python scripts/cards.py --user utkraa9 --out assets
       - name: Commit generated assets
         run: |
           git config user.name 'github-actions[bot]'
