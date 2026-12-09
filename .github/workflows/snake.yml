@@ -40,7 +40,7 @@ jobs:
           TOTAL=$(gh api graphql -f query='query($login:String!){user(login:$login){contributionsCollection{contributionCalendar{totalContributions}}}}' -F login=utkraa9 --jq '.data.user.contributionsCollection.contributionCalendar.totalContributions')
           case "$TOTAL" in ''|*[!0-9]*) echo "Bad contribution count: $TOTAL"; exit 1;; esac
           add_label() {
-            sed -i "s|</svg>|<text x=\"0\" y=\"-12\" font-family=\"Arial,sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"$2\">$TOTAL contributions in the last year</text></svg>|" "$1"
+            sed -i "s|</svg>|<text x=\"848\" y=\"-14\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"$2\">$TOTAL contributions in the last year</text></svg>|" "$1"
           }
           add_label dist/github-contribution-grid-snake.svg "#24292f"
           add_label dist/github-contribution-grid-snake-dark.svg "#39d353"
