@@ -26,8 +26,8 @@ I learn by shipping. Most of what I build solves a real problem for real users, 
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**Freshers'26 – Civil**](https://github.com/utkraa9/freshers26-civil) | Event site for a college freshers' party: registration, event details, organizer access and a mobile-first UI | HTML, CSS, JavaScript, Supabase (Postgres) |
-| [**Freshers'26 – MNC**](https://github.com/utkraa9/freshers26-mnc) | Registration and ticketing with payment tracking, an admin panel and an organizer expenses dashboard | HTML, JavaScript, Node API, Supabase |
+| [**Freshers'26 â€“ Civil**](https://github.com/utkraa9/freshers26-civil) | Event site for a college freshers' party: registration, event details, organizer access and a mobile-first UI | HTML, CSS, JavaScript, Supabase (Postgres) |
+| [**Freshers'26 â€“ MNC**](https://github.com/utkraa9/freshers26-mnc) | Registration and ticketing with payment tracking, an admin panel and an organizer expenses dashboard | HTML, JavaScript, Node API, Supabase |
 | [**Unknown Face Alert**](https://github.com/utkraa9/unknown-face-alert) | Webcam face recognition that flags unknown people and sends alerts through n8n (Telegram, email, Sheets). Built for an AI hackathon | Python, OpenCV, n8n |
 | [**BugBounty AI**](https://github.com/utkraa9/bugbounty-ai) | AI-assisted workflow for authorized security recon and evidence collection | Python, FastAPI, HTML |
 | [**LeetCode**](https://github.com/utkraa9/leetcode) | Solutions in C, from easy to hard, with topic tags | C |
@@ -58,9 +58,9 @@ I learn by shipping. Most of what I build solves a real problem for real users, 
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/utkraa9/utkraa9/output/profile-night-rainbow.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/utkraa9/utkraa9/output/profile-night-green.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/utkraa9/utkraa9/output/profile-green-animate.svg">
-    <img src="https://raw.githubusercontent.com/utkraa9/utkraa9/output/profile-green-animate.svg" width="100%" alt="3D contribution graph">
+    <img src="https://raw.githubusercontent.com/utkraa9/utkraa9/output/profile-green-animate.svg" width="80%" alt="3D contribution graph">
   </picture>
 </p>
 

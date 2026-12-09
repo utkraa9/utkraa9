@@ -40,7 +40,7 @@ jobs:
           USERNAME: utkraa9
 
       - name: Collect 3D graph into dist
-        run: cp profile-3d-contrib/*.svg dist/
+        run: cp profile-3d-contrib/profile-night-green.svg profile-3d-contrib/profile-green-animate.svg dist/
 
       - name: Publish all profile graphics
         uses: crazy-max/ghaction-github-pages@v3.1.0
