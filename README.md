@@ -56,9 +56,9 @@ I learn by shipping. Most of what I build solves a real problem for real users, 
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/utkraa9/utkraa9/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/utkraa9/utkraa9/output/github-contribution-grid-snake.svg">
-    <img src="https://raw.githubusercontent.com/utkraa9/utkraa9/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution snake">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/utkraa9/utkraa9/output/github-contribution-grid-snake-dark.svg?v=2">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/utkraa9/utkraa9/output/github-contribution-grid-snake.svg?v=2">
+    <img src="https://raw.githubusercontent.com/utkraa9/utkraa9/output/github-contribution-grid-snake.svg?v=2" width="100%" alt="Contribution snake">
   </picture>
 </p>
 
