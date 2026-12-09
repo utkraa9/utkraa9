@@ -1,131 +1,69 @@
 <div align="center">
 
-# `Utkarsh Pal`
+# Utkarsh Pal
 
-### `AI / ML` • `Full-Stack Development` • `Problem Solving`
+**Student developer building event platforms, AI automation and security tools.**
 
-<p>
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=2600&pause=900&color=39D353&center=true&vCenter=true&width=650&lines=Building+AI-powered+projects;Learning+by+shipping;Turning+ideas+into+working+software;01010100+01110101+01110100+01101011">
-</p>
+<a href="https://github.com/utkraa9?tab=repositories"><img src="https://img.shields.io/badge/GitHub-utkraa9-111111?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+<a href="https://leetcode.com/u/utkraa9/"><img src="https://img.shields.io/badge/LeetCode-utkraa9-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"></a>
 
-<p><a href="https://github.com/utkraa9"><img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white"></a>
-<img src="https://komarev.com/ghpvc/?username=utkraa9&color=39d353&style=for-the-badge&label=PROFILE+VIEWS"></p>
 </div>
 
 ---
 
-## `~/` whoami
+## About
 
-```console
-$ cat about.txt
-```
+I learn by shipping. Most of what I build solves a real problem for real users, from college event registration and payments to AI-driven alerts and automation.
 
-Hi, I'm **Utkarsh Pal** — a student who likes building practical software, experimenting with AI, and turning ideas into working projects.
-
-- Currently building **AI-powered developer tools**
-- Exploring **AI/ML, automation, backend development and cybersecurity**
-- Learning by shipping projects instead of only following tutorials
-- Interested in **open source, hackathons and real-world problem solving**
+- Building full-stack apps with auth, payments, databases and admin dashboards
+- Experimenting with computer vision, AI workflows and n8n automation
+- Interested in cybersecurity, hackathons and open source
+- Practising data structures and algorithms in C on LeetCode
 
 ---
 
-## `toolbox`
+## Projects
 
-<p align="center"><img src="https://skillicons.dev/icons?i=python,cpp,java,js,html,css,react,nodejs,fastapi,git,github,vscode,supabase&perline=13"></p>
-
----
-
-## `the radar`
-
-<table><tr><td width="50%" align="center">
-
-### Self-rated
-<img src="assets/radar-dark.svg" width="390" alt="Utkarsh skill radar">
-
-</td><td width="50%" align="center">
-
-### GitHub language mix
-<img src="assets/radar-langs-dark.svg" width="390" alt="Languages from GitHub repositories">
-
-</td></tr></table>
+| Project | What it does | Stack |
+|---|---|---|
+| [**Freshers'26 – Civil**](https://github.com/utkraa9/freshers26-civil) | Event site for a college freshers' party: registration, event details, organizer access and a mobile-first UI | HTML, CSS, JavaScript, Supabase (Postgres) |
+| [**Freshers'26 – MNC**](https://github.com/utkraa9/freshers26-mnc) | Registration and ticketing with payment tracking, an admin panel and an organizer expenses dashboard | HTML, JavaScript, Node API, Supabase |
+| [**Unknown Face Alert**](https://github.com/utkraa9/unknown-face-alert) | Webcam face recognition that flags unknown people and sends alerts through n8n (Telegram, email, Sheets). Built for an AI hackathon | Python, OpenCV, n8n |
+| [**BugBounty AI**](https://github.com/utkraa9/bugbounty-ai) | AI-assisted workflow for authorized security recon and evidence collection | Python, FastAPI, HTML |
+| [**LeetCode**](https://github.com/utkraa9/leetcode) | Solutions in C, from easy to hard, with topic tags | C |
 
 ---
 
-## `activity`
+## Stack
 
-<p align="center">
-  <img
-    src="https://raw.githubusercontent.com/utkraa9/utkraa9/output/activity-graph.svg"
-    width="100%"
-    alt="Utkarsh's GitHub Activity Graph"
-  />
-</p>
-
-
-
+<p align="center"><img src="https://skillicons.dev/icons?i=python,c,js,html,css,nodejs,fastapi,supabase,postgres,git,github,vscode&perline=12" alt="Tech stack"></p>
 
 ---
 
-## `projects`
-
-<table><tr><td width="50%" valign="top">
-
-### 🛡️ AI Guardian
-Unknown-face detection and alert system using computer vision.
-
-**Stack:** Python • OpenCV • Face Recognition
-
-<a href="https://github.com/utkraa9/unknown-face-alert">View repository →</a>
-
-</td><td width="50%" valign="top">
-
-### 🐞 BugBounty AI
-AI-assisted workflow for authorized security reconnaissance and evidence collection.
-
-**Stack:** Python • FastAPI • AI • Recon
-
-<a href="https://github.com/utkraa9/bugbounty-ai">View repository →</a>
-
-</td></tr></table>
-
----
-
-## `github stats`
-
-<p align="center"><img src="assets/stats.svg" width="760" alt="GitHub statistics"></p>
-
----
-
-## `contribution snake`
+## GitHub
 
 <p align="center">
   <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/utkraa9/utkraa9/output/github-contribution-grid-snake-dark.svg"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/utkraa9/utkraa9/output/github-contribution-grid-snake.svg"
-    />
-    <img
-      src="https://raw.githubusercontent.com/utkraa9/utkraa9/output/github-contribution-grid-snake.svg"
-      alt="GitHub contribution snake"
-      width="100%"
-    />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/radar-langs-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/radar-langs-light.svg">
+    <img src="assets/radar-langs-dark.svg" width="390" alt="Languages across my GitHub repositories">
+  </picture>
+</p>
+
+<p align="center"><img src="assets/stats.svg" width="760" alt="GitHub statistics"></p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/utkraa9/utkraa9/output/activity-graph.svg" width="100%" alt="GitHub activity graph">
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/utkraa9/utkraa9/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/utkraa9/utkraa9/output/github-contribution-grid-snake.svg">
+    <img src="https://raw.githubusercontent.com/utkraa9/utkraa9/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution snake">
   </picture>
 </p>
 
 ---
 
-## `featured`
-
-| Project | What it does |
-|---|---|
-| [AI Guardian](https://github.com/utkraa9/unknown-face-alert) | Detects unknown faces and triggers alerts |
-| [BugBounty AI](https://github.com/utkraa9/bugbounty-ai) | Authorized recon and security evidence workflow |
-| **More projects** | Add your best repositories here |
-
----
-
-<div align="center">### `keep building.`</div>
+<h3 align="center">Keep building.</h3>
